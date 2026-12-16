@@ -2,7 +2,7 @@
 
 <div align="center">
 <h1>Picopedia</h1>
-<h2>An exhaustive collection of PICO-8 learning material, resources, and communities.</h2>
+<h2>An exhaustive [^1]  collection of (mostly) PICO-8 learning material, resources, and communities.</h2>
 </div>
 
 
@@ -45,3 +45,8 @@ keep checking up on the spreadsheet below,
 
 :joystick: [iiviigames](https://twitter.com/iiviigames)  
 :game_die: [RotundBun](https://www.reddit.com/user/RotundBun/)
+
+
+ - - - - -
+
+ [^1]: This is actually just my blog about games design now, but whatever.
